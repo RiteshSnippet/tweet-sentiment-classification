@@ -1,0 +1,2 @@
+Model,Validation Accuracy,Validation Macro-F1,Test Accuracy,Test Macro-F1,Training Time (seconds),Total Parameters,Model Size (MB)
+DistilBERT,0.744,0.727287140004011,0.6896776294366656,0.6891679601512156,395.14605927467346,66955779,256.1125545501709

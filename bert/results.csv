@@ -1,0 +1,2 @@
+Model,Validation Accuracy,Validation Macro-F1,Test Accuracy,Test Macro-F1,Training Time (seconds),Total Parameters,Trainable Parameters,Model Size (MB)
+BERT-base,0.7415,0.7271632083775216,0.6856072940410289,0.6852735363381646,641.7033519744873,109484547,109484547,418.3575496673584

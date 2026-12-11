@@ -1,0 +1,2 @@
+Best Model,Best Validation Macro-F1,Best Model Test Accuracy,Best Model Test Macro-F1,Total Test Samples,Misclassified Samples,Misclassification Percentage
+DistilBERT,0.727287140004011,0.689840442852491,0.6893025230868018,12284,3810,31.0159557147509
