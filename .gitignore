@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+error_analysis/all_misclassified.csv
+error_analysis/manual_error_review.csv
+distilbert/checkpoints/
+bert/checkpoints/
